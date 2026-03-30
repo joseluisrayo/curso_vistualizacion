@@ -2,7 +2,7 @@
 $host = "192.168.100.20";
 $db   = "virtualizacion_upeu";
 $user = "root";
-$pass = "";
+$pass = "upeu123";
 
 $conn = new mysqli($host, $user, $pass, $db);
 
